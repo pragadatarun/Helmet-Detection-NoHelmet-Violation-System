@@ -8,24 +8,25 @@ __pycache__/
 .pytest_cache/
 
 # Logs, Temp & Local Databases
-logs/
+/logs/
+/backend/logs/
 *.log
 *.db
 *.sqlite
 *.sqlite3
 *_h264.mp4
-tmp*
+/tmp*
 
 # Generated Media, Evidence & Videos
-evidence/
-input_videos/
-output_videos/
+/evidence/
+/input_videos/
+/output_videos/
 
 # Datasets, Backups & Legacy Archives
-datasets/
-_backups/
-archive/
-models/original_models/
+/datasets/
+/_backups/
+/archive/
+/models/original_models/
 
 # Secrets, IDE & OS
 .env
