@@ -1,0 +1,180 @@
+{
+  "model_path": "A:\\Projects\\ANPR_Complete_Project\\models\\helmet_yolo11n.pt",
+  "dataset_path": "A:\\Projects\\ANPR_Complete_Project\\datasets\\helmet_detection\\yolo_prepared",
+  "train_images": 3058,
+  "val_images": 358,
+  "test_images": 238,
+  "test_labels": 238,
+  "test_labels_sha256_unchanged": true,
+  "overall_val": {
+    "precision": 0.8981236798562401,
+    "recall": 0.8669140129588824,
+    "f1": 0.8822429193517796,
+    "mAP50": 0.9038222332439788,
+    "mAP50_95": 0.6063320665674803
+  },
+  "per_class_val": {
+    "Helmet": {
+      "precision": 0.9179827832212724,
+      "recall": 0.8850574712643678,
+      "f1": 0.9012195027379698,
+      "mAP50": 0.9141442068507181,
+      "mAP50_95": 0.6343257693641091
+    },
+    "NoHelmet": {
+      "precision": 0.8782645764912078,
+      "recall": 0.848770554653397,
+      "f1": 0.863265718546008,
+      "mAP50": 0.8935002596372396,
+      "mAP50_95": 0.5783383637708519
+    }
+  },
+  "confusion_matrix": [
+    [
+      152.0,
+      11.0,
+      24.0
+    ],
+    [
+      10.0,
+      233.0,
+      59.0
+    ],
+    [
+      12.0,
+      28.0,
+      0.0
+    ]
+  ],
+  "val_speed_ms": {
+    "preprocess": 1.7785142857316998,
+    "inference": 60.155235714284736,
+    "loss": 0.00016848739391161488,
+    "postprocess": 0.8859558823767183
+  },
+  "operational_conf035": {
+    "images_with_fp": 48,
+    "total_fp": 55,
+    "images_with_fn": 44,
+    "total_fn": 62,
+    "top_fp_examples": [
+      {
+        "image": "Image_00194.jpg",
+        "fp_count": 2,
+        "details": [
+          [
+            "NoHelmet",
+            0.606
+          ],
+          [
+            "NoHelmet",
+            0.54
+          ]
+        ]
+      },
+      {
+        "image": "Image_00733.jpg",
+        "fp_count": 2,
+        "details": [
+          [
+            "NoHelmet",
+            0.518
+          ],
+          [
+            "NoHelmet",
+            0.508
+          ]
+        ]
+      },
+      {
+        "image": "Image_01072.jpg",
+        "fp_count": 2,
+        "details": [
+          [
+            "NoHelmet",
+            0.625
+          ],
+          [
+            "Helmet",
+            0.557
+          ]
+        ]
+      },
+      {
+        "image": "Image_01323.jpg",
+        "fp_count": 2,
+        "details": [
+          [
+            "Helmet",
+            0.562
+          ],
+          [
+            "Helmet",
+            0.432
+          ]
+        ]
+      },
+      {
+        "image": "Image_01407.jpg",
+        "fp_count": 2,
+        "details": [
+          [
+            "NoHelmet",
+            0.627
+          ],
+          [
+            "Helmet",
+            0.57
+          ]
+        ]
+      }
+    ],
+    "top_fn_examples": [
+      {
+        "image": "Image_00705.jpg",
+        "fn_count": 5,
+        "details": [
+          "NoHelmet",
+          "Helmet",
+          "Helmet",
+          "NoHelmet",
+          "NoHelmet"
+        ]
+      },
+      {
+        "image": "Image_01541.jpg",
+        "fn_count": 3,
+        "details": [
+          "NoHelmet",
+          "Helmet",
+          "NoHelmet"
+        ]
+      },
+      {
+        "image": "Image_01707.jpg",
+        "fn_count": 3,
+        "details": [
+          "NoHelmet",
+          "NoHelmet",
+          "NoHelmet"
+        ]
+      },
+      {
+        "image": "Image_00058.jpg",
+        "fn_count": 2,
+        "details": [
+          "NoHelmet",
+          "Helmet"
+        ]
+      },
+      {
+        "image": "Image_00090.jpg",
+        "fn_count": 2,
+        "details": [
+          "NoHelmet",
+          "NoHelmet"
+        ]
+      }
+    ]
+  }
+}

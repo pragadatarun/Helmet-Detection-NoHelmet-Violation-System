@@ -1,0 +1,37 @@
+# Python & Virtual Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs, Temp & Local Databases
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*_h264.mp4
+tmp*
+
+# Generated Media, Evidence & Videos
+evidence/
+input_videos/
+output_videos/
+
+# Datasets, Backups & Legacy Archives
+datasets/
+_backups/
+archive/
+models/original_models/
+
+# Secrets, IDE & OS
+.env
+.streamlit/secrets.toml
+frontend/.streamlit/secrets.toml
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

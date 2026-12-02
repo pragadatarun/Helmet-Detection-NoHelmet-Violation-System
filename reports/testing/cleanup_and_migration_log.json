@@ -1,0 +1,306 @@
+{
+  "moved_count": 3,
+  "archived_count": 60,
+  "deleted_count": 8,
+  "deleted_total_mb": 119.58,
+  "skipped_locked": [
+    {
+      "path": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\logs\\system.log",
+      "error": "[WinError 32] The process cannot access the file because it is being used by another process: 'A:\\\\Projects\\\\ANPR_Complete_Project\\\\Automatic_Number_Plate_Recognition\\\\data\\\\logs\\\\system.log'"
+    },
+    {
+      "path": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\logs",
+      "error": "[WinError 32] The process cannot access the file because it is being used by another process: 'A:\\\\Projects\\\\ANPR_Complete_Project\\\\Automatic_Number_Plate_Recognition\\\\data\\\\logs\\\\system.log'"
+    }
+  ],
+  "moved": [
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Dataset_Collection\\01_Helmet_Detection",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\datasets\\helmet_detection\\edgevision_voc_original"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Dataset_Collection\\DATASET_INVENTORY.md",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\datasets\\helmet_detection\\DATASET_INVENTORY.md"
+    },
+    {
+      "from": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\EdgeVision_Helmet_YOLO_Prepared (copied cleanly)",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\datasets\\helmet_detection\\yolo_prepared"
+    }
+  ],
+  "archived": [
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Dataset_Collection\\02_Indian_Number_Plates",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\old_datasets\\02_Indian_Number_Plates"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Dataset_Collection\\03_Red_Light_Traffic",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\old_datasets\\03_Red_Light_Traffic"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Dataset_Collection\\04_Project_Evidence",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\old_datasets\\04_Project_Evidence"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Archived_Processing_Videos_20261127",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\Archived_Processing_Videos_20261127"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\highway_traffic_clip_processed_180ce7.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\highway_traffic_clip_processed_180ce7.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\highway_traffic_clip_processed_4239c5.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\highway_traffic_clip_processed_4239c5.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\highway_traffic_clip_processed_e3d4db.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\highway_traffic_clip_processed_e3d4db.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\highway_traffic_clip_processed_e3d4db_h264.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\highway_traffic_clip_processed_e3d4db_h264.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_0038cf.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_0038cf.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_0038cf_h264.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_0038cf_h264.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_0b7a09.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_0b7a09.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_45d0a0.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_45d0a0.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_45d0a0_h264.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_45d0a0_h264.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_9318f7.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_9318f7.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_944e7c.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_944e7c.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_a3ab59.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_a3ab59.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_a3ab59_h264.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_a3ab59_h264.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_baa9c0.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_baa9c0.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_d689d4.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_d689d4.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_test_t.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_test_t.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\real_traffic_sample_processed_test_t_h264.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\real_traffic_sample_processed_test_t_h264.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\sample_highway_traffic_processed_a66b14.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\sample_highway_traffic_processed_a66b14.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\sample_highway_traffic_processed_a66b14_h264.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\sample_highway_traffic_processed_a66b14_h264.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\sample_highway_traffic_processed_test_e.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\sample_highway_traffic_processed_test_e.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos\\sample_highway_traffic_processed_test_e_h264.mp4",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\anpr_processed_videos\\sample_highway_traffic_processed_test_e_h264.mp4"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\evidence\\plates",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\evidence_plates"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\models\\easyocr",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_models\\easyocr"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\models\\helmet_detector.pt",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_models\\helmet_detector.pt"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\models\\plate_detector.pt",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_models\\plate_detector.pt"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\models\\README.md",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_models\\README.md"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\models\\yolo11n.pt",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_models\\yolo11n.pt"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\.gitignore",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\.gitignore"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\app.py",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\app.py"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\config.yaml",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\config.yaml"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\database\\violations_export.csv",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_outputs\\violations_export.csv"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\association",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\association"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\database",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\database"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\detection",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\detection"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\docs",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\docs"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\evidence",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\evidence"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\models",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\models"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\README.md",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\README.md"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\recognition",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\recognition"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\reports",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\reports"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\requirements.txt",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\requirements.txt"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\scripts",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\scripts"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\tests",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\tests"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\tracking",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\tracking"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\utils",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\utils"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\video_processing",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\video_processing"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\violations",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\violations"
+    },
+    {
+      "from": "A:\\Projects\\ANPR_Complete_Project\\project_file_list.txt",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_anpr_backend\\project_file_list.txt"
+    },
+    {
+      "from": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\Redesigned_Dashboard\\components\\pipeline_optimizer.py",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_frontend\\pipeline_optimizer.py"
+    },
+    {
+      "from": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\Redesigned_Dashboard\\pages\\violations_plates.py",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_frontend\\violations_plates.py"
+    },
+    {
+      "from": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\Redesigned_Dashboard\\tests",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_frontend\\tests"
+    },
+    {
+      "from": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\Redesigned_Dashboard\\CLEANUP_AUDIT_REPORT.md",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_frontend\\CLEANUP_AUDIT_REPORT.md"
+    },
+    {
+      "from": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\Redesigned_Dashboard\\DATASET_INVENTORY.md",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_frontend\\DATASET_INVENTORY.md"
+    },
+    {
+      "from": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\Redesigned_Dashboard\\scripts",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_frontend\\scripts"
+    },
+    {
+      "from": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\Redesigned_Dashboard\\_backup_20261127_2305",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_frontend\\_backup_20261127_2305"
+    },
+    {
+      "from": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\Redesigned_Dashboard\\_backup_20261201_1140",
+      "to": "A:\\Projects\\ANPR_Complete_Project\\archive\\old_frontend\\_backup_20261201_1140"
+    }
+  ],
+  "deleted_sample_and_totals": [
+    {
+      "path": "A:\\Projects\\ANPR_Complete_Project\\datasets\\helmet_detection\\yolo_prepared\\test\\labels.cache",
+      "size_bytes": 57977
+    },
+    {
+      "path": "A:\\Projects\\ANPR_Complete_Project\\Dataset_Collection",
+      "size_bytes": 0
+    },
+    {
+      "path": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\database",
+      "size_bytes": 131072
+    },
+    {
+      "path": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\evidence",
+      "size_bytes": 98518712
+    },
+    {
+      "path": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\input_videos",
+      "size_bytes": 26681424
+    },
+    {
+      "path": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\data\\processed_videos",
+      "size_bytes": 0
+    },
+    {
+      "path": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\Redesigned_Dashboard\\data\\logs\\system.log",
+      "size_bytes": 0
+    },
+    {
+      "path": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\Redesigned_Dashboard\\data",
+      "size_bytes": 0
+    }
+  ]
+}

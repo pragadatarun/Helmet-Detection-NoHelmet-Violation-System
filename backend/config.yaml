@@ -1,0 +1,42 @@
+# ==============================================================================
+# HELMET DETECTION & NO-HELMET VIOLATION MONITORING SYSTEM
+# Master Configuration File
+# ==============================================================================
+
+system:
+  device: "cpu"
+  cpu_threads: 6
+  interop_threads: 1
+  seed: 42
+
+models:
+  helmet_detector:
+    weights_path: "../models/helmet_yolo11n.pt"
+    backup_weights_path: "../models/original_models/helmet_detector.pt"
+    confidence_threshold: 0.35
+    imgsz: 640
+    fuse: true
+    classes:
+      0: "Helmet"
+      1: "NoHelmet"
+
+violations:
+  helmet:
+    # Event-level duplicate prevention & occlusion grace window (in video frames)
+    grace_period_frames: 20
+    min_event_frames: 2
+    match_iou_threshold: 0.20
+    match_distance_factor: 0.65
+
+storage:
+  evidence_dir: "../evidence"
+  database_path: "database/traffic_violations.db"
+  schema_path: "database/schema.sql"
+  input_videos_dir: "../input_videos"
+  output_videos_dir: "../output_videos"
+  snapshot_format: "jpg"
+
+logging:
+  level: "INFO"
+  log_file: "logs/system.log"
+  log_to_console: true

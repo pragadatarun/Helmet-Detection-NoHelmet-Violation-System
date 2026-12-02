@@ -1,0 +1,21 @@
+# Helmet Detection & No-Helmet Violation Monitoring System
+# Active dependencies verified for Windows 11 / Python 3.13.5 (CPU)
+
+# Deep Learning & Computer Vision
+torch==2.14.0
+torchvision==0.29.0
+ultralytics==8.4.142
+opencv-python==5.0.0.93
+opencv-python-headless==5.1.0.95
+Pillow>=10.0.0
+
+# Web Dashboard & Visualization
+streamlit==1.63.0
+
+# Data Persistence & Configuration
+numpy>=1.26.0
+pandas==2.3.3
+PyYAML==6.0.3
+
+# Testing
+pytest==9.2.0

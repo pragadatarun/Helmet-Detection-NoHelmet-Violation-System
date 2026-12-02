@@ -1,0 +1,562 @@
+{
+  "integrity_verified_unchanged": true,
+  "integrity": {
+    "new_best_sha256": "a9dce2a607d77bb950695552abe6d7147384ebf7feef52d3f96d4f37cedb19b5",
+    "old_helmet_sha256": "05ed3a517485292d42d6eb6c9be3987ea51cd162e04807d2741eadcac8a19e6c",
+    "data_yaml_sha256": "30d868662dacd4250a59ab477f21ba1a7239229f9fe866a3f64a4258929f5d5e",
+    "test_manifest": {
+      "image_count": 238,
+      "label_count": 238,
+      "labels_sha256": "c23b97c32c015dd5eb201b008ae882d399c55165d7352468c8fd37e6484c444e"
+    }
+  },
+  "tier_definition": {
+    "proxy": "Normalized GT bounding-box height (bh = bbox_h / img_h) for 2D image-scale proxy only (NOT physical distance).",
+    "thresholds": {
+      "Distant": "bh < 0.08",
+      "Medium": "0.08 <= bh < 0.16",
+      "Close": "bh >= 0.16"
+    },
+    "matching_rule": "Predictions filtered at conf >= 0.35; greedy highest-confidence 1-to-1 same-class matching at IoU >= 0.5.",
+    "tier_attribution": {
+      "TP": "Assigned to the matched GT box's normalized bh tier.",
+      "FN": "Assigned to the unmatched GT box's normalized bh tier.",
+      "FP": "Unmatched prediction (no available same-class GT with IoU >= 0.50; includes cross-class confusions and pure background FPs) assigned to the predicted box's normalized pred_bh tier so tier TP/FP/FN sum exactly to overall TP/FP/FN."
+    }
+  },
+  "models": {
+    "new_best": {
+      "path": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\helmet_experiments\\yolo11n_edgevision_640_12ep\\weights\\best.pt",
+      "size_bytes": 5439578,
+      "task": "detect",
+      "names": {
+        "0": "Helmet",
+        "1": "NoHelmet"
+      },
+      "train_args_data": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\EdgeVision_Helmet_YOLO_Prepared\\data.yaml",
+      "train_args_model": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\models\\yolo11n.pt",
+      "train_args_imgsz": 640,
+      "train_args_epochs": 12,
+      "epoch": -1
+    },
+    "old_helmet": {
+      "path": "A:\\Projects\\ANPR_Complete_Project\\Automatic_Number_Plate_Recognition\\models\\helmet_detector.pt",
+      "size_bytes": 6229688,
+      "task": "detect",
+      "names": {
+        "0": "Hardhat",
+        "1": "NO-Hardhat"
+      },
+      "train_args_data": "D:\\dev\\yolov5\\datasets\\Hard-Hats-2/data.yaml",
+      "train_args_model": "yolov8n.yaml",
+      "train_args_imgsz": 640,
+      "train_args_epochs": 2,
+      "epoch": -1
+    }
+  },
+  "ultralytics_val_test": {
+    "new_best": {
+      "overall": {
+        "precision": 0.8981236798562401,
+        "recall": 0.8669140129588824,
+        "f1": 0.8822429193517796,
+        "mAP50": 0.9038222332439788,
+        "mAP50_95": 0.6063320665674803
+      },
+      "per_class": {
+        "Helmet": {
+          "precision": 0.9179827832212724,
+          "recall": 0.8850574712643678,
+          "f1": 0.9012195027379698,
+          "mAP50": 0.9141442068507181,
+          "mAP50_95": 0.6343257693641091
+        },
+        "NoHelmet": {
+          "precision": 0.8782645764912078,
+          "recall": 0.848770554653397,
+          "f1": 0.863265718546008,
+          "mAP50": 0.8935002596372396,
+          "mAP50_95": 0.5783383637708519
+        }
+      },
+      "val_speed_ms": {
+        "preprocess": 1.948419327714002,
+        "inference": 71.28882857138989,
+        "loss": 0.00017605041556780328,
+        "postprocess": 1.6880025210381415
+      },
+      "confusion_matrix": [
+        [
+          152.0,
+          11.0,
+          24.0
+        ],
+        [
+          10.0,
+          233.0,
+          59.0
+        ],
+        [
+          12.0,
+          28.0,
+          0.0
+        ]
+      ],
+      "output_dir": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\helmet_phase4_evaluation\\new_best_test"
+    },
+    "old_helmet": {
+      "overall": {
+        "precision": 0.5485566505407041,
+        "recall": 0.5115365111561866,
+        "f1": 0.5294001797727818,
+        "mAP50": 0.51709888966604,
+        "mAP50_95": 0.22518796500975893
+      },
+      "per_class": {
+        "Helmet": {
+          "precision": 0.38799369807609213,
+          "recall": 0.7068965517241379,
+          "f1": 0.5010025567598734,
+          "mAP50": 0.568147094741656,
+          "mAP50_95": 0.22711101831196534
+        },
+        "NoHelmet": {
+          "precision": 0.7091196030053161,
+          "recall": 0.3161764705882353,
+          "f1": 0.43735061330593117,
+          "mAP50": 0.4660506845904241,
+          "mAP50_95": 0.2232649117075524
+        }
+      },
+      "val_speed_ms": {
+        "preprocess": 1.7677457983322598,
+        "inference": 64.28381932769794,
+        "loss": 0.00017226895059658482,
+        "postprocess": 1.9796483192592615
+      },
+      "confusion_matrix": [
+        [
+          120.0,
+          45.0,
+          84.0
+        ],
+        [
+          4.0,
+          66.0,
+          20.0
+        ],
+        [
+          50.0,
+          161.0,
+          0.0
+        ]
+      ],
+      "output_dir": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\helmet_phase4_evaluation\\old_helmet_test"
+    }
+  },
+  "operational_and_tiers": {
+    "new_best": {
+      "speed": {
+        "images": 238,
+        "threads": 6,
+        "imgsz": 640,
+        "conf": 0.35,
+        "fused_in_memory": true,
+        "mean_ms_per_img": 76.90365672272132,
+        "median_ms_per_img": 63.13840000075288,
+        "p95_ms_per_img": 145.19999500007526,
+        "total_time_s": 18.303070300007676,
+        "fps": 13.003282842655103
+      },
+      "operational_conf035_iou050": {
+        "overall": {
+          "tp": 384,
+          "fp": 55,
+          "fn": 62,
+          "precision": 0.8747152619589977,
+          "recall": 0.8609865470852018,
+          "f1": 0.8677966101694915
+        },
+        "per_class": {
+          "Helmet": {
+            "tp": 155,
+            "fp": 18,
+            "fn": 19,
+            "precision": 0.8959537572254336,
+            "recall": 0.8908045977011494,
+            "f1": 0.893371757925072
+          },
+          "NoHelmet": {
+            "tp": 229,
+            "fp": 37,
+            "fn": 43,
+            "precision": 0.8609022556390977,
+            "recall": 0.8419117647058824,
+            "f1": 0.8513011152416358
+          }
+        },
+        "fp_breakdown": {
+          "true_helmet_as_nohelmet": 8,
+          "true_nohelmet_as_helmet": 8,
+          "background_as_helmet": 10,
+          "background_as_nohelmet": 29
+        }
+      },
+      "tier_breakdown_conf035_iou050": {
+        "Distant": {
+          "overall": {
+            "tp": 114,
+            "fp": 27,
+            "fn": 42,
+            "precision": 0.8085106382978723,
+            "recall": 0.7307692307692307,
+            "f1": 0.7676767676767676,
+            "gt_count": 156
+          },
+          "Helmet": {
+            "tp": 66,
+            "fp": 9,
+            "fn": 15,
+            "precision": 0.88,
+            "recall": 0.8148148148148148,
+            "f1": 0.8461538461538461,
+            "gt_count": 81
+          },
+          "NoHelmet": {
+            "tp": 48,
+            "fp": 18,
+            "fn": 27,
+            "precision": 0.7272727272727273,
+            "recall": 0.64,
+            "f1": 0.6808510638297872,
+            "gt_count": 75
+          }
+        },
+        "Medium": {
+          "overall": {
+            "tp": 231,
+            "fp": 23,
+            "fn": 20,
+            "precision": 0.9094488188976378,
+            "recall": 0.9203187250996016,
+            "f1": 0.9148514851485149,
+            "gt_count": 251
+          },
+          "Helmet": {
+            "tp": 72,
+            "fp": 8,
+            "fn": 4,
+            "precision": 0.9,
+            "recall": 0.9473684210526315,
+            "f1": 0.9230769230769231,
+            "gt_count": 76
+          },
+          "NoHelmet": {
+            "tp": 159,
+            "fp": 15,
+            "fn": 16,
+            "precision": 0.9137931034482759,
+            "recall": 0.9085714285714286,
+            "f1": 0.9111747851002865,
+            "gt_count": 175
+          }
+        },
+        "Close": {
+          "overall": {
+            "tp": 39,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.8863636363636364,
+            "recall": 1.0,
+            "f1": 0.9397590361445783,
+            "gt_count": 39
+          },
+          "Helmet": {
+            "tp": 17,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.9444444444444444,
+            "recall": 1.0,
+            "f1": 0.9714285714285714,
+            "gt_count": 17
+          },
+          "NoHelmet": {
+            "tp": 22,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.8461538461538461,
+            "recall": 1.0,
+            "f1": 0.9166666666666666,
+            "gt_count": 22
+          }
+        }
+      }
+    },
+    "old_helmet": {
+      "speed": {
+        "images": 238,
+        "threads": 6,
+        "imgsz": 640,
+        "conf": 0.35,
+        "fused_in_memory": true,
+        "mean_ms_per_img": 73.44832563025453,
+        "median_ms_per_img": 61.7916499995772,
+        "p95_ms_per_img": 127.60185999759415,
+        "total_time_s": 17.480701500000578,
+        "fps": 13.615014248712624
+      },
+      "operational_conf035_iou050": {
+        "overall": {
+          "tp": 127,
+          "fp": 79,
+          "fn": 319,
+          "precision": 0.616504854368932,
+          "recall": 0.28475336322869954,
+          "f1": 0.3895705521472392
+        },
+        "per_class": {
+          "Helmet": {
+            "tp": 100,
+            "fp": 66,
+            "fn": 74,
+            "precision": 0.6024096385542169,
+            "recall": 0.5747126436781609,
+            "f1": 0.5882352941176471
+          },
+          "NoHelmet": {
+            "tp": 27,
+            "fp": 13,
+            "fn": 245,
+            "precision": 0.675,
+            "recall": 0.09926470588235294,
+            "f1": 0.17307692307692307
+          }
+        },
+        "fp_breakdown": {
+          "true_helmet_as_nohelmet": 2,
+          "true_nohelmet_as_helmet": 24,
+          "background_as_helmet": 42,
+          "background_as_nohelmet": 11
+        }
+      },
+      "tier_breakdown_conf035_iou050": {
+        "Distant": {
+          "overall": {
+            "tp": 45,
+            "fp": 44,
+            "fn": 111,
+            "precision": 0.5056179775280899,
+            "recall": 0.28846153846153844,
+            "f1": 0.36734693877551017,
+            "gt_count": 156
+          },
+          "Helmet": {
+            "tp": 40,
+            "fp": 33,
+            "fn": 41,
+            "precision": 0.547945205479452,
+            "recall": 0.49382716049382713,
+            "f1": 0.5194805194805194,
+            "gt_count": 81
+          },
+          "NoHelmet": {
+            "tp": 5,
+            "fp": 11,
+            "fn": 70,
+            "precision": 0.3125,
+            "recall": 0.06666666666666667,
+            "f1": 0.10989010989010989,
+            "gt_count": 75
+          }
+        },
+        "Medium": {
+          "overall": {
+            "tp": 68,
+            "fp": 28,
+            "fn": 183,
+            "precision": 0.7083333333333334,
+            "recall": 0.27091633466135456,
+            "f1": 0.3919308357348703,
+            "gt_count": 251
+          },
+          "Helmet": {
+            "tp": 51,
+            "fp": 27,
+            "fn": 25,
+            "precision": 0.6538461538461539,
+            "recall": 0.6710526315789473,
+            "f1": 0.6623376623376623,
+            "gt_count": 76
+          },
+          "NoHelmet": {
+            "tp": 17,
+            "fp": 1,
+            "fn": 158,
+            "precision": 0.9444444444444444,
+            "recall": 0.09714285714285714,
+            "f1": 0.17616580310880828,
+            "gt_count": 175
+          }
+        },
+        "Close": {
+          "overall": {
+            "tp": 14,
+            "fp": 7,
+            "fn": 25,
+            "precision": 0.6666666666666666,
+            "recall": 0.358974358974359,
+            "f1": 0.4666666666666667,
+            "gt_count": 39
+          },
+          "Helmet": {
+            "tp": 9,
+            "fp": 6,
+            "fn": 8,
+            "precision": 0.6,
+            "recall": 0.5294117647058824,
+            "f1": 0.5625,
+            "gt_count": 17
+          },
+          "NoHelmet": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 17,
+            "precision": 0.8333333333333334,
+            "recall": 0.22727272727272727,
+            "f1": 0.35714285714285715,
+            "gt_count": 22
+          }
+        }
+      }
+    }
+  },
+  "error_analysis_artifacts": {
+    "new_best_errors": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\helmet_phase4_evaluation\\error_analysis\\new_best_errors.jpg",
+    "old_helmet_errors": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\helmet_phase4_evaluation\\error_analysis\\old_helmet_errors.jpg",
+    "side_by_side_old_vs_new": "C:\\Users\\lenovo\\.gemini\\antigravity\\scratch\\helmet_phase4_evaluation\\error_analysis\\side_by_side_old_vs_new.jpg",
+    "new_worst_images": [
+      {
+        "name": "Image_00705.jpg",
+        "tp": 5,
+        "fp": 1,
+        "fn": 5
+      },
+      {
+        "name": "Image_01541.jpg",
+        "tp": 1,
+        "fp": 2,
+        "fn": 3
+      },
+      {
+        "name": "Image_00366.jpg",
+        "tp": 4,
+        "fp": 1,
+        "fn": 2
+      },
+      {
+        "name": "Image_00733.jpg",
+        "tp": 6,
+        "fp": 2,
+        "fn": 1
+      },
+      {
+        "name": "Image_00866.jpg",
+        "tp": 0,
+        "fp": 1,
+        "fn": 2
+      },
+      {
+        "name": "Image_01707.jpg",
+        "tp": 2,
+        "fp": 0,
+        "fn": 3
+      },
+      {
+        "name": "Image_01806.jpg",
+        "tp": 3,
+        "fp": 1,
+        "fn": 2
+      },
+      {
+        "name": "Image_01895.jpg",
+        "tp": 1,
+        "fp": 2,
+        "fn": 1
+      },
+      {
+        "name": "Image_00058.jpg",
+        "tp": 3,
+        "fp": 0,
+        "fn": 2
+      },
+      {
+        "name": "Image_00090.jpg",
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      }
+    ],
+    "old_worst_images": [
+      {
+        "name": "Image_00705.jpg",
+        "tp": 2,
+        "fp": 1,
+        "fn": 8
+      },
+      {
+        "name": "Image_00028.jpg",
+        "tp": 1,
+        "fp": 3,
+        "fn": 5
+      },
+      {
+        "name": "Image_00366.jpg",
+        "tp": 1,
+        "fp": 2,
+        "fn": 5
+      },
+      {
+        "name": "Image_00751.jpg",
+        "tp": 2,
+        "fp": 3,
+        "fn": 4
+      },
+      {
+        "name": "Image_00727.jpg",
+        "tp": 0,
+        "fp": 1,
+        "fn": 5
+      },
+      {
+        "name": "Image_00733.jpg",
+        "tp": 2,
+        "fp": 1,
+        "fn": 5
+      },
+      {
+        "name": "Image_00058.jpg",
+        "tp": 0,
+        "fp": 0,
+        "fn": 5
+      },
+      {
+        "name": "Image_00465.jpg",
+        "tp": 0,
+        "fp": 1,
+        "fn": 4
+      },
+      {
+        "name": "Image_01707.jpg",
+        "tp": 0,
+        "fp": 0,
+        "fn": 5
+      },
+      {
+        "name": "Image_01989.jpg",
+        "tp": 0,
+        "fp": 1,
+        "fn": 4
+      }
+    ]
+  }
+}

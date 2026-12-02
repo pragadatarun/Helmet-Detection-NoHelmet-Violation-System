@@ -1,0 +1,21 @@
+# Helmet Detection & NoHelmet Violation Detection System
+# Streamlit Community Cloud & Local CPU Dependencies
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.0+cpu
+torchvision==0.29.0+cpu
+
+# Object Detection & Computer Vision
+ultralytics==8.4.142
+opencv-python-headless==5.1.0.95
+imageio-ffmpeg>=0.5.1
+Pillow>=10.0.0
+
+# Web Dashboard & Charts
+streamlit==1.63.0
+altair>=5.0.0
+
+# Data & Configuration
+numpy>=1.26.0
+pandas==2.3.3
+PyYAML==6.0.3
